@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3626-smallest-divisible-digit-product-i](https://github.com/Tejasv2004/Daily-Problems-Leetcode/tree/master/3626-smallest-divisible-digit-product-i) |
 | [3805-maximize-active-section-with-trade-i](https://github.com/Tejasv2004/Daily-Problems-Leetcode/tree/master/3805-maximize-active-section-with-trade-i) |
 | [3820-number-of-unique-xor-triplets-ii](https://github.com/Tejasv2004/Daily-Problems-Leetcode/tree/master/3820-number-of-unique-xor-triplets-ii) |
+| [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Tejasv2004/Daily-Problems-Leetcode/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Array
 |  |
 | ------- |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/Tejasv2004/Daily-Problems-Leetcode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4184-minimum-operations-to-sort-a-permutation](https://github.com/Tejasv2004/Daily-Problems-Leetcode/tree/master/4184-minimum-operations-to-sort-a-permutation) |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/Tejasv2004/Daily-Problems-Leetcode/tree/master/4205-minimum-xor-path-in-a-grid) |
+| [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Tejasv2004/Daily-Problems-Leetcode/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [4256-construct-uniform-parity-array-i](https://github.com/Tejasv2004/Daily-Problems-Leetcode/tree/master/4256-construct-uniform-parity-array-i) |
 | [4284-smallest-stable-index-i](https://github.com/Tejasv2004/Daily-Problems-Leetcode/tree/master/4284-smallest-stable-index-i) |
 | [4285-smallest-stable-index-ii](https://github.com/Tejasv2004/Daily-Problems-Leetcode/tree/master/4285-smallest-stable-index-ii) |
